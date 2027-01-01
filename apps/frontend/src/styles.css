@@ -1,24 +1,26 @@
-body {
-  margin: 0;
-  min-height: 100svh;
-  display: grid;
-  place-items: center;
-  background: #101820;
-  color: #f3f7fc;
-  font-family: system-ui, sans-serif;
-  text-align: center;
+@import '@fontsource/prompt/400.css';
+@import '@fontsource/prompt/600.css';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Prompt', sans-serif;
+  --color-surface: #171d1f;
+  --color-content: #e1e1e1;
+  --color-muted: #a5a5a5;
+  --color-field: #888888;
+  --color-accent: #81fe88;
 }
 
-h1 {
-  margin: 0;
-  font-size: clamp(2rem, 11vw, 5rem);
-  letter-spacing: -0.06em;
-}
+@layer base {
+  body {
+    @apply m-0 min-w-80 bg-black font-sans text-content antialiased;
+  }
 
-span {
-  color: #72e6b1;
-}
+  button, a, input {
+    @apply focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent;
+  }
 
-p {
-  color: #b2c4d5;
+  button, a {
+    -webkit-tap-highlight-color: transparent;
+  }
 }

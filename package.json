@@ -3,6 +3,7 @@
   "private": true,
   "packageManager": "pnpm@12.31.0",
   "scripts": {
+    "test": "pnpm --filter @codeconnect/frontend test",
     "dev": "pnpm -r --parallel run dev",
     "build": "pnpm -r run build",
     "typecheck": "pnpm -r run typecheck",
