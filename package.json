@@ -1,0 +1,16 @@
+{
+  "name": "codeconnect",
+  "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "frontend": "pnpm --filter @codeconnect/frontend",
+    "backend": "pnpm --filter @codeconnect/backend",
+    "dev:frontend": "pnpm frontend dev",
+    "dev:backend": "pnpm backend dev",
+    "build:frontend": "pnpm frontend build",
+    "build:backend": "pnpm backend build"
+  }
+}
